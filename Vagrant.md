@@ -9,5 +9,5 @@ To follow this guide you need to have vagrant installed. [Vagrantup.com](https:/
 4. In the Vagrant folder run ```vagrant up```.
 5. Once the VM is set up, run ```vagrant ssh``` to enter the VM.
 6. Now that you're inside the VM run mongodb-runner start to start a local instance of mongodb.
-7. Navigate to your project directory and run ```npm start```.
+7. Navigate to your project directory and run ```npm start```.  
 Your Parse Server app should now be running at http://localhost:1337/parse

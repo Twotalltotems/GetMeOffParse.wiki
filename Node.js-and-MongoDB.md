@@ -4,6 +4,7 @@ To get started using Node.js and MongoDB on your local machine follow these step
 ```bash
 npm install -g mongodb-runner
 ```  
+
 3. start mongodb-runner by running the following
 ```bash
 mongodb-runner start

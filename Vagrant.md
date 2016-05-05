@@ -15,4 +15,5 @@ $path_to_project_on_server = '/App'
 5. Once the VM is set up, run ```vagrant ssh``` to enter the VM.
 6. Now that you're inside the VM run mongodb-runner start to start a local instance of mongodb.
 7. Navigate to your project directory and run ```npm start```.  
-Your Parse Server app should now be running at http://localhost:1337/parse
+Your Parse Server app should now be running at http://localhost:1337/parse.  
+If you're using the ExampleApp, go to http://localhost:1337/test to make sure everything is setup correctly.

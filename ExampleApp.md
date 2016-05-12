@@ -27,3 +27,6 @@ npm start
 to start the app. Once you see ```parse-server-test running on port 1337``` printed on your terminal window, Parse Server will be running at http://localhost:1337/parse  
 
 To make sure this is running correctly go http://localhost:1337/test and follow the test instructions.  
+
+### Cloud Code
+To start writing custom cloud code function, navigate to ExampleApp/app/cloud/main.js and start writing some cloud code functions. Refer to the [Parse Cloud Code docs](https://parse.com/docs/cloudcode/guide) for help writing cloud code.

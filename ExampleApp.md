@@ -1,7 +1,29 @@
 The example app in this repo is a basic example of a Parse Server app.  
 
-To get started using the example app, start by doing one of the following:
-* Setup Vagrant using the Vagrantfile in this repo [vagrant](https://github.com/Twotalltotems/GetMeOffParse/wiki/Vagrant).  
-* Install [Node and Mongo locally](https://github.com/Twotalltotems/GetMeOffParse/wiki/Node.js-and-MongoDB).
+### Install Node.js
+To install Node.js, go to the node website [Node.js](https://nodejs.org/en/) and follow the instructions to install.
 
-To run the example app, run npm start from the root directory of the app.
+### Install Mongodb Runner
+To Install mongodb-runner, make sure you have node.js installed, then run the following in terminal 
+```bash
+npm install -g mongodb-runner
+```  
+start mongodb-runner by running the following
+```bash
+mongodb-runner start
+```  
+You will now have a local MongoDB instance at mongodb://localhost:27017/dev
+
+### Example Project
+To run the example project, clone this repo onto your computer and navigate the ExampleApp directory.
+Run
+```bash
+npm install
+```
+to install any dependencies. Then run
+```bash
+npm start
+```
+to start the app. Once you see ```parse-server-test running on port 1337``` printed on your terminal window, Parse Server will be running at http://localhost:1337/parse  
+
+To make sure this is running correctly go http://localhost:1337/test and follow the test instructions.  
